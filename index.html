@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mirror Desk (demo)</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Mirror Desk</h1><p>Phase 1 demo. Connection and latency are simulated.</p></header>
+<main>
+<section class="stage">
+  <div class="phone"><div id="screen">No device connected</div></div>
+</section>
+<aside>
+  <fieldset><legend>Connection</legend>
+    <label><input type="radio" name="link" value="usb" checked> USB</label>
+    <label><input type="radio" name="link" value="wifi"> Wi‑Fi</label>
+    <button id="connect">Connect</button>
+    <p id="status" role="status">Disconnected</p>
+  </fieldset>
+  <fieldset><legend>Latency</legend>
+    <output id="latency">–</output>
+    <canvas id="graph" width="280" height="70" aria-label="Latency history"></canvas>
+  </fieldset>
+  <fieldset><legend>Audio</legend>
+    <label><input type="checkbox" id="system" checked> System audio</label>
+    <label><input type="checkbox" id="mic"> Microphone (optional)</label>
+    <label>Volume <input type="range" id="volume" value="70"></label>
+  </fieldset>
+</aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
